@@ -1,0 +1,116 @@
+{
+  "model_version": "v1-xgb-20260508170842",
+  "trained_at": "2026-05-08T17:08:42.559559+00:00",
+  "dataset_path": "ml\\data\\synthetic_transactions.csv",
+  "row_count": 15000,
+  "train_row_count": 11986,
+  "test_row_count": 3014,
+  "train_user_count": 24,
+  "test_user_count": 6,
+  "split_strategy": "group_shuffle_by_user",
+  "feature_columns": [
+    "amount",
+    "avg_amount_24h",
+    "distance_from_last_location_km",
+    "txn_count_1h",
+    "txn_count_24h",
+    "failed_attempt_count",
+    "time_since_last_txn_seconds",
+    "old_balance_origin",
+    "new_balance_origin",
+    "old_balance_destination",
+    "new_balance_destination",
+    "device_trusted",
+    "status",
+    "transaction_type",
+    "payment_method",
+    "merchant_category",
+    "device_type",
+    "channel",
+    "city",
+    "country"
+  ],
+  "categorical_columns": [
+    "status",
+    "transaction_type",
+    "payment_method",
+    "merchant_category",
+    "device_type",
+    "channel",
+    "city",
+    "country"
+  ],
+  "metrics": {
+    "roc_auc": 0.997,
+    "pr_auc": 0.9833,
+    "precision": 0.9374,
+    "recall": 0.998,
+    "f1": 0.9668,
+    "decision_threshold": 0.5
+  },
+  "threshold_report": {
+    "selected_threshold": 0.5,
+    "candidates": [
+      {
+        "threshold": 0.3,
+        "precision": 0.9341,
+        "recall": 1.0,
+        "f1": 0.9659
+      },
+      {
+        "threshold": 0.35,
+        "precision": 0.9341,
+        "recall": 1.0,
+        "f1": 0.9659
+      },
+      {
+        "threshold": 0.4,
+        "precision": 0.9341,
+        "recall": 1.0,
+        "f1": 0.9659
+      },
+      {
+        "threshold": 0.45,
+        "precision": 0.9341,
+        "recall": 1.0,
+        "f1": 0.9659
+      },
+      {
+        "threshold": 0.5,
+        "precision": 0.9374,
+        "recall": 0.998,
+        "f1": 0.9668
+      },
+      {
+        "threshold": 0.55,
+        "precision": 0.9374,
+        "recall": 0.998,
+        "f1": 0.9668
+      },
+      {
+        "threshold": 0.6,
+        "precision": 0.9374,
+        "recall": 0.998,
+        "f1": 0.9668
+      },
+      {
+        "threshold": 0.65,
+        "precision": 0.9372,
+        "recall": 0.9941,
+        "f1": 0.9648
+      },
+      {
+        "threshold": 0.7,
+        "precision": 0.9369,
+        "recall": 0.9902,
+        "f1": 0.9628
+      },
+      {
+        "threshold": 0.75,
+        "precision": 0.9369,
+        "recall": 0.9902,
+        "f1": 0.9628
+      }
+    ]
+  }
+}
